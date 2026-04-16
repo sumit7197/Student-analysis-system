@@ -1,0 +1,11 @@
+Student_ID,Name,Age,Gender,Maths,English,Computer,Attendance,Study_Hours_per_Week,Final_Result
+1,Sumit,22,M,78,80,85,85,15,Pass
+2,Rahul,21,M,65,70,68,75,10,Pass
+3,Priya,20,F,88,85,90,90,18,Pass
+4,Aman,23,M,45,40,42,60,5,Fail
+5,Neha,21,F,70,78,80,80,12,Pass
+6,Karan,22,M,55,60,65,65,8,Pass
+7,Anjali,20,F,90,92,95,95,20,Pass
+8,Vikas,23,M,35,30,38,50,4,Fail
+9,Sneha,21,F,82,85,88,88,16,Pass
+10,Arjun,22,M,60,68,70,70,9,Pass
